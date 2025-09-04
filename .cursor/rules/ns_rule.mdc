@@ -1,0 +1,14 @@
+---
+description: Flutter Best Practices
+globs:
+alwaysApply: true
+---
+
+- Use Padding or spacing in Row and Column instead of SizedBox gapping.
+- Create a Component for Integrity in App and avoiding repeated code.
+- If there is a button and not a navigationlink then, open the view by modal.
+- Always develop with moduler components.
+- No _build... method in widgets. Create new widget instead.
+- Import files by package: decleration instead of ../ 
+- Files length have not be more than 150 lines
+- Do not use spesific names for components. Instead use more general names. (For example use optionSection instead of slidersection)
